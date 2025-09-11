@@ -1,0 +1,33 @@
+{
+  "name": "blendet-1-module-node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "generate": "node src/scripts/generateProducts.js",
+    "get-products-by-min-price": "node src/scripts/getProductsByMinPrice.js",
+    "get-total-price": "node src/scripts/getTotalPrice.js",
+    "get-unique-categories": "node src/scripts/getUniqueCategories.js",
+    "modify-products": "node src/scripts/modifyProducts.js",
+    "group-products": "node src/scripts/groupProductsByCategories.js",
+    "create-products-files": "node src/scripts/createProductsFiles.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oksana-Moskovko/blendet-1-module-node.git"
+  },
+  "keywords": [],
+  "author": "Oksana Moskovko <omoskovko98@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Oksana-Moskovko/blendet-1-module-node/issues"
+  },
+  "homepage": "https://github.com/Oksana-Moskovko/blendet-1-module-node#readme",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@faker-js/faker": "^10.0.0",
+    "eslint": "^9.35.0",
+    "globals": "^16.3.0"
+  }
+}
